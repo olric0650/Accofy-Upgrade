@@ -36,27 +36,21 @@
 }
 
 :root {
-  /* Color Palette: Deep Blue/Indigo (Trust) + Emerald (Success) + Clean Slate */
-  
-  /* Background: Very light slate blue tint */
+  /* High-Efficiency Financial Palette: Slate & Subtle Grid */
   --background: 210 40% 98%;
-  --foreground: 222 47% 11%; /* Dark Navy */
+  --foreground: 222 47% 11%;
 
-  /* Primary: Vibrant Indigo */
   --primary: 221 83% 53%;
   --primary-foreground: 210 40% 98%;
 
-  /* Secondary: Soft Slate */
   --secondary: 210 40% 96.1%;
   --secondary-foreground: 222 47% 11.2%;
 
-  /* Muted: Grayish Blue */
   --muted: 210 40% 96.1%;
   --muted-foreground: 215 16% 47%;
 
-  /* Accent: Emerald Green for financial positivity */
-  --accent: 150 60% 94%; /* Light green bg */
-  --accent-foreground: 160 84% 39%; /* Darker green text */
+  --accent: 150 60% 94%;
+  --accent-foreground: 160 84% 39%;
 
   --destructive: 0 84.2% 60.2%;
   --destructive-foreground: 210 40% 98%;
@@ -72,30 +66,29 @@
 }
 
 .dark {
-  /* Dark Mode: Deep Navy Background */
-  --background: 222 47% 11%;
+  --background: 222 47% 6%; /* Deeper background for less strain */
   --foreground: 210 40% 98%;
 
   --primary: 217 91% 60%;
   --primary-foreground: 222 47% 11%;
 
-  --secondary: 217 32% 17%;
+  --secondary: 217 32% 12%;
   --secondary-foreground: 210 40% 98%;
 
-  --muted: 217 32% 17%;
+  --muted: 217 32% 12%;
   --muted-foreground: 215 20% 65%;
 
-  --accent: 217 32% 17%;
+  --accent: 217 32% 12%;
   --accent-foreground: 210 40% 98%;
 
   --destructive: 0 62.8% 30.6%;
   --destructive-foreground: 210 40% 98%;
 
-  --border: 217 32% 17%;
-  --input: 217 32% 17%;
+  --border: 217 32% 12%;
+  --input: 217 32% 12%;
   --ring: 224 76% 48%;
 
-  --card: 222 47% 11%;
+  --card: 222 47% 8%;
   --card-foreground: 210 40% 98%;
 }
 
@@ -105,13 +98,17 @@
   }
   body {
     @apply font-sans antialiased bg-background text-foreground selection:bg-primary/20;
+    /* Financial Grid Pattern */
+    background-image: 
+      linear-gradient(to right, hsl(var(--border) / 0.3) 1px, transparent 1px),
+      linear-gradient(to bottom, hsl(var(--border) / 0.3) 1px, transparent 1px);
+    background-size: 40px 40px;
   }
   h1, h2, h3, h4, h5, h6 {
     @apply font-heading font-bold tracking-tight;
   }
 }
 
-/* Custom Utilities for Glassmorphism & Gradients */
 @layer utilities {
   .glass {
     @apply bg-white/70 dark:bg-slate-900/70 backdrop-blur-md border border-white/20 dark:border-white/10;
@@ -123,5 +120,11 @@
 
   .text-gradient-emerald {
     @apply bg-clip-text text-transparent bg-gradient-to-r from-emerald-500 to-teal-500;
+  }
+  
+  /* Precision Scanline Effect for specific areas */
+  .scanline {
+    background: linear-gradient(to bottom, transparent 50%, hsl(var(--border) / 0.1) 50%);
+    background-size: 100% 4px;
   }
 }
