@@ -76,7 +76,7 @@ export function Navbar() {
             <img 
               src="/attached_assets/accofy-logo_1767049410883.png" 
               alt="ACCOFY Logo" 
-              className="h-10 w-auto object-contain brightness-110 contrast-125"
+              className="h-12 w-auto object-contain brightness-125 contrast-125"
             />
           </a>
         </Link>
