@@ -19,7 +19,6 @@ export default function Home() {
         <PlatformSection />
         <SolutionsSection />
         <HowItWorks />
-        <CustomersSection />
         <ResourcesSection />
         <InformationSection />
       </main>
