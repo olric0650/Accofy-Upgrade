@@ -53,45 +53,23 @@ export default function Contact() {
             </p>
           </div>
 
-          <div className="grid lg:grid-cols-3 gap-12">
+          <div className="flex flex-col items-center gap-12">
             {/* Contact Info */}
-            <div className="lg:col-span-1 space-y-8">
-              <div className="flex gap-4">
-                <div className="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center text-blue-600 shrink-0">
-                  <Mail className="w-6 h-6" />
+            <div className="w-full max-w-md space-y-8">
+              <div className="flex flex-col items-center text-center gap-4">
+                <div className="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center text-blue-600 shrink-0">
+                  <Mail className="w-8 h-8" />
                 </div>
                 <div>
-                  <h4 className="font-bold text-slate-900 mb-1">Email Us</h4>
-                  <p className="text-slate-600 text-sm">support@accofy.online</p>
-                  <p className="text-slate-600 text-sm">sales@accofy.online</p>
-                </div>
-              </div>
-
-              <div className="flex gap-4">
-                <div className="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center text-blue-600 shrink-0">
-                  <Phone className="w-6 h-6" />
-                </div>
-                <div>
-                  <h4 className="font-bold text-slate-900 mb-1">Call Us</h4>
-                  <p className="text-slate-600 text-sm">+1 (555) 000-0000</p>
-                  <p className="text-slate-600 text-sm">Mon-Fri, 9am-6pm EST</p>
-                </div>
-              </div>
-
-              <div className="flex gap-4">
-                <div className="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center text-blue-600 shrink-0">
-                  <MapPin className="w-6 h-6" />
-                </div>
-                <div>
-                  <h4 className="font-bold text-slate-900 mb-1">Visit Us</h4>
-                  <p className="text-slate-600 text-sm">123 Finance Plaza</p>
-                  <p className="text-slate-600 text-sm">New York, NY 10001</p>
+                  <h4 className="font-bold text-xl text-slate-900 mb-1">Email Us</h4>
+                  <p className="text-blue-600 font-semibold text-lg">emre@accofy.net</p>
+                  <p className="text-slate-500 text-sm mt-2">We typically respond within 24 hours.</p>
                 </div>
               </div>
             </div>
 
             {/* Contact Form */}
-            <div className="lg:col-span-2 bg-white rounded-2xl p-8 shadow-xl border border-slate-100">
+            <div className="w-full bg-white rounded-2xl p-8 shadow-xl border border-slate-100">
               <Form {...form}>
                 <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
                   <div className="grid md:grid-cols-2 gap-6">
