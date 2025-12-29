@@ -45,6 +45,11 @@ export function Navbar() {
               {item}
             </a>
           ))}
+          <Link href="/contact">
+            <a className="text-sm font-bold text-slate-700 hover:text-blue-600 transition-colors uppercase tracking-wider">
+              Contact
+            </a>
+          </Link>
         </div>
 
         <div className="hidden lg:flex items-center gap-6">
