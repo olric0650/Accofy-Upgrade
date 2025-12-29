@@ -5,8 +5,6 @@ export function CustomersSection() {
   return (
     <section id="customers" className="py-24 bg-slate-900 text-white overflow-hidden">
       <div className="container mx-auto px-6 text-center">
-        <h2 className="text-blue-400 font-bold uppercase tracking-widest text-sm mb-4">Our Customers</h2>
-        <h3 className="text-3xl lg:text-5xl font-heading font-black mb-16">Trusted by World-Class Finance Teams</h3>
         <div className="grid lg:grid-cols-2 gap-8 text-left">
           <div className="p-10 rounded-3xl bg-white/5 border border-white/10 relative">
              <Star className="text-blue-400 w-8 h-8 mb-6 fill-blue-400" />
