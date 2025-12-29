@@ -1,5 +1,6 @@
 import { Navbar } from "@/components/navbar";
 import { Hero } from "@/components/hero";
+import { AutomationSection } from "@/components/automation-section";
 import { Features } from "@/components/features";
 import { PlatformSection } from "@/components/platform-section";
 import { SolutionsSection } from "@/components/solutions-section";
@@ -15,6 +16,7 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
+        <AutomationSection />
         <Features />
         <PlatformSection />
         <SolutionsSection />

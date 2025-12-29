@@ -126,6 +126,14 @@ export function Navbar() {
               </NavigationMenuItem>
 
               <NavigationMenuItem>
+                <Link href="/about">
+                  <NavigationMenuLink className="group inline-flex h-10 w-max items-center justify-center rounded-md bg-transparent px-4 py-2 text-sm font-bold text-slate-300 uppercase tracking-wider transition-colors hover:text-white hover:bg-slate-800 focus:outline-none disabled:pointer-events-none disabled:opacity-50">
+                    About
+                  </NavigationMenuLink>
+                </Link>
+              </NavigationMenuItem>
+
+              <NavigationMenuItem>
                 <Link href="/contact">
                   <NavigationMenuLink className="group inline-flex h-10 w-max items-center justify-center rounded-md bg-transparent px-4 py-2 text-sm font-bold text-slate-300 uppercase tracking-wider transition-colors hover:text-white hover:bg-slate-800 focus:outline-none disabled:pointer-events-none disabled:opacity-50">
                     Contact
@@ -175,6 +183,9 @@ export function Navbar() {
               ))}
             </div>
             <div className="h-px bg-slate-100" />
+            <Link href="/about" onClick={() => setIsOpen(false)}>
+              <a className="text-sm font-bold text-slate-700 uppercase tracking-wider">About</a>
+            </Link>
             <Link href="/contact" onClick={() => setIsOpen(false)}>
               <a className="text-sm font-bold text-slate-700 uppercase tracking-wider">Contact</a>
             </Link>
