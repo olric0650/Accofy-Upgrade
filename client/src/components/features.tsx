@@ -1,117 +1,127 @@
 import { motion } from "framer-motion";
 import { 
-  LineChart, 
-  Wallet, 
-  ShieldCheck, 
   Zap, 
-  Globe2, 
-  PieChart 
+  BarChart2, 
+  ShieldCheck, 
+  Search, 
+  Layers, 
+  RefreshCw,
+  FileText,
+  Clock
 } from "lucide-react";
-import featureImage from "@assets/generated_images/clean_ui_visualization_of_an_analytics_dashboard_card..png";
 
-const features = [
+const capabilities = [
   {
-    icon: LineChart,
-    title: "Real-time Analytics",
-    description: "Monitor your cash flow and financial health with interactive, real-time dashboards."
+    icon: Zap,
+    title: "AI-Driven Transaction Matching",
+    description: "Automate high-volume transaction matching with 1:1, 1:M, and M:M logic across bank statements, GL, and sub-ledgers."
   },
   {
-    icon: Wallet,
-    title: "Smart Budgeting",
-    description: "Set budgets, track spending, and get alerts before you overspend."
+    icon: BarChart2,
+    title: "Real-Time Balance Sheet Visibility",
+    description: "Get a centralized view of your reconciliation status across all global entities and accounts."
   },
   {
     icon: ShieldCheck,
-    title: "Bank-Grade Security",
-    description: "Your data is encrypted with 256-bit AES ensuring enterprise-level protection."
+    title: "Continuous Audit Readiness",
+    description: "Maintain a complete audit trail with all supporting documents, comments, and approvals attached to each reconciliation."
   },
   {
-    icon: Zap,
-    title: "Automated Bookkeeping",
-    description: "AI automatically categorizes transactions, saving you hours of manual work."
-  },
-  {
-    icon: Globe2,
-    title: "Multi-Currency Support",
-    description: "Manage international business with ease. Auto-converted exchange rates."
-  },
-  {
-    icon: PieChart,
-    title: "Tax Preparation",
-    description: "Generate tax-ready reports instantly. Be prepared for tax season, effortlessly."
+    icon: Search,
+    title: "Variance Investigation",
+    description: "Automatically identify and flag anomalies or discrepancies for immediate investigation by your team."
   }
 ];
 
 export function Features() {
   return (
-    <section id="features" className="py-24 bg-slate-50 dark:bg-slate-900/50">
+    <section className="py-24 bg-white">
       <div className="container mx-auto px-6">
-        <div className="text-center max-w-2xl mx-auto mb-16">
-          <h2 className="text-3xl lg:text-4xl font-heading font-bold text-slate-900 dark:text-white mb-4">
-            Everything you need to <br/>
-            <span className="text-primary">master your finances</span>
-          </h2>
-          <p className="text-slate-600 dark:text-slate-400 text-lg">
-            Powerful tools designed for modern businesses. Simple enough for startups, robust enough for enterprises.
+        <div className="text-center max-w-3xl mx-auto mb-20">
+          <h2 className="text-primary font-bold uppercase tracking-widest text-sm mb-4">Core Capabilities</h2>
+          <h3 className="text-3xl lg:text-5xl font-heading font-black text-slate-900 mb-6">
+            Eliminate Manual Reconciliations Forever
+          </h3>
+          <p className="text-xl text-slate-600">
+            Accofy's platform is designed for complex enterprise environments, providing end-to-end automation for the entire financial close process.
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {features.map((feature, index) => (
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          {capabilities.map((cap, i) => (
             <motion.div
-              key={index}
+              key={i}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: index * 0.1 }}
-              className="bg-white dark:bg-slate-950 p-8 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group"
+              transition={{ delay: i * 0.1 }}
+              className="p-8 rounded-2xl border border-slate-100 bg-slate-50/50 hover:bg-white hover:shadow-2xl hover:border-blue-100 transition-all duration-300"
             >
-              <div className="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors duration-300">
-                <feature.icon className="w-6 h-6" />
+              <div className="w-14 h-14 bg-blue-600 rounded-xl flex items-center justify-center text-white mb-6 shadow-lg shadow-blue-200">
+                <cap.icon className="w-7 h-7" />
               </div>
-              <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-3">
-                {feature.title}
-              </h3>
-              <p className="text-slate-600 dark:text-slate-400 leading-relaxed">
-                {feature.description}
+              <h4 className="text-xl font-bold text-slate-900 mb-4">{cap.title}</h4>
+              <p className="text-slate-600 leading-relaxed text-sm">
+                {cap.description}
               </p>
             </motion.div>
           ))}
         </div>
 
-        {/* Feature Spotlight */}
-        <div className="mt-24 bg-primary rounded-3xl p-8 lg:p-12 overflow-hidden relative">
-          <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-white/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 pointer-events-none" />
+        {/* Process Section */}
+        <div className="mt-32 grid lg:grid-cols-2 gap-16 items-center bg-slate-900 rounded-[2.5rem] p-8 lg:p-20 text-white overflow-hidden relative">
+          <div className="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+             <div className="absolute top-0 left-0 w-[500px] h-[500px] bg-blue-500 rounded-full blur-[120px]" />
+          </div>
           
-          <div className="grid lg:grid-cols-2 gap-12 items-center relative z-10">
-            <div className="text-white">
-              <h3 className="text-3xl lg:text-4xl font-bold mb-6">
-                Automate your entire workflow
-              </h3>
-              <p className="text-blue-100 text-lg mb-8 leading-relaxed">
-                Connect your bank accounts, CRMs, and payment processors. Let Accofy handle the heavy lifting of synchronization and reconciliation.
-              </p>
-              <ul className="space-y-4">
-                {[
-                  "One-click bank integration",
-                  "Automated receipt scanning", 
-                  "Customizable approval workflows"
-                ].map((item, i) => (
-                  <li key={i} className="flex items-center gap-3">
-                    <div className="w-6 h-6 rounded-full bg-blue-400/30 flex items-center justify-center">
-                      <svg className="w-4 h-4 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M5 13l4 4L19 7" /></svg>
-                    </div>
-                    <span className="font-medium">{item}</span>
-                  </li>
-                ))}
-              </ul>
+          <div className="relative z-10">
+            <h3 className="text-3xl lg:text-4xl font-bold mb-8">Why Enterprise Finance Teams Trust Accofy</h3>
+            <div className="space-y-8">
+              {[
+                { icon: Clock, title: "Reduce Close Cycle Time", desc: "Shorten your financial close by up to 5 days with automated workflows." },
+                { icon: FileText, title: "Standardized Templates", desc: "Enforce consistent reconciliation standards across all global teams." },
+                { icon: Layers, title: "ERP Agnostic", desc: "Seamlessly integrates with SAP, Oracle, NetSuite, and Microsoft Dynamics." }
+              ].map((item, i) => (
+                <div key={i} className="flex gap-6">
+                  <div className="w-12 h-12 bg-blue-500/20 rounded-lg flex items-center justify-center text-blue-400 shrink-0 border border-blue-500/30">
+                    <item.icon className="w-6 h-6" />
+                  </div>
+                  <div>
+                    <h5 className="text-xl font-bold mb-2">{item.title}</h5>
+                    <p className="text-slate-400 leading-relaxed">{item.desc}</p>
+                  </div>
+                </div>
+              ))}
             </div>
-            <div className="relative">
-               <img 
-                 src={featureImage} 
-                 alt="Analytics Dashboard" 
-                 className="rounded-xl shadow-2xl border-4 border-white/20 transform lg:rotate-3 hover:rotate-0 transition-transform duration-500"
-               />
+          </div>
+          
+          <div className="relative z-10 lg:pl-10">
+            <div className="bg-white/5 backdrop-blur-md rounded-3xl p-8 border border-white/10">
+              <div className="text-center mb-8">
+                <div className="text-5xl font-black text-blue-400 mb-2">90%</div>
+                <div className="text-sm font-bold uppercase tracking-widest text-slate-300">Auto-Matching Rate</div>
+              </div>
+              <div className="space-y-4">
+                {[
+                  { label: "Data Ingestion", progress: "100%" },
+                  { label: "AI Matching", progress: "92%" },
+                  { label: "Auto-Reconciliation", progress: "88%" }
+                ].map((bar, i) => (
+                  <div key={i}>
+                    <div className="flex justify-between text-sm font-bold mb-2">
+                      <span>{bar.label}</span>
+                      <span>{bar.progress}</span>
+                    </div>
+                    <div className="h-2 bg-white/10 rounded-full overflow-hidden">
+                      <motion.div 
+                        initial={{ width: 0 }}
+                        whileInView={{ width: bar.progress }}
+                        className="h-full bg-blue-500"
+                      />
+                    </div>
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
         </div>
