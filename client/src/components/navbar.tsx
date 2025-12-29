@@ -30,11 +30,6 @@ const resourcesItems = [
   { title: "Blog", desc: "Financial insights and news", icon: BookOpen },
 ];
 
-const customersItems = [
-  { title: "Case Studies", desc: "Real success stories", icon: MessageSquare },
-  { title: "Reviews", desc: "What our users say", icon: Users },
-];
-
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -72,7 +67,7 @@ export function Navbar() {
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
         scrolled
           ? "bg-white border-b border-slate-200 py-3 shadow-sm"
-          : "bg-transparent py-5"
+          : "bg-white/80 backdrop-blur-md border-b border-slate-100 py-5"
       )}
     >
       <div className="container mx-auto px-6 flex items-center justify-between">
@@ -112,19 +107,6 @@ export function Navbar() {
                   <ul className="grid w-[400px] gap-3 p-4 md:w-[500px] md:grid-cols-2 lg:w-[600px]">
                     {solutionsItems.map((item) => (
                       <ListItem key={item.title} {...item} href="#solutions" />
-                    ))}
-                  </ul>
-                </NavigationMenuContent>
-              </NavigationMenuItem>
-
-              <NavigationMenuItem>
-                <NavigationMenuTrigger className="text-sm font-bold text-slate-700 uppercase tracking-wider bg-transparent hover:bg-transparent data-[state=open]:bg-transparent">
-                  Customers
-                </NavigationMenuTrigger>
-                <NavigationMenuContent>
-                  <ul className="grid w-[400px] gap-3 p-4 md:w-[500px] md:grid-cols-2 lg:w-[600px]">
-                    {customersItems.map((item) => (
-                      <ListItem key={item.title} {...item} href="#customers" />
                     ))}
                   </ul>
                 </NavigationMenuContent>
