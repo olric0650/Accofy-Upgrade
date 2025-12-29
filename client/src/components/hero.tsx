@@ -1,8 +1,8 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, CheckCircle2, BarChart2, Zap, Shield, RefreshCw } from "lucide-react";
+import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { Link } from "wouter";
-import heroImage from "@assets/generated_images/modern_clean_financial_dashboard_hero_banner..png";
+import { DashboardTeaser } from "./dashboard-teaser";
 
 export function Hero() {
   return (
@@ -56,23 +56,7 @@ export function Hero() {
             transition={{ duration: 0.8 }}
             className="relative"
           >
-            <div className="relative rounded-2xl overflow-hidden shadow-[0_32px_64px_-16px_rgba(0,0,0,0.1)] border border-slate-200">
-              <img src={heroImage} alt="Dashboard Preview" className="w-full h-auto" />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-900/10 to-transparent" />
-            </div>
-            
-            {/* Floating Stats */}
-            <div className="absolute -bottom-6 -right-6 bg-white p-6 rounded-xl shadow-2xl border border-slate-100 hidden md:block animate-bounce-subtle">
-              <div className="flex items-center gap-4">
-                <div className="w-12 h-12 bg-green-50 rounded-full flex items-center justify-center text-green-600">
-                  <RefreshCw className="w-6 h-6 animate-spin-slow" />
-                </div>
-                <div>
-                  <div className="text-2xl font-black text-slate-900">40%</div>
-                  <div className="text-xs font-bold text-slate-500 uppercase">Faster Close</div>
-                </div>
-              </div>
-            </div>
+            <DashboardTeaser />
           </motion.div>
         </div>
       </div>
