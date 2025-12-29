@@ -73,12 +73,11 @@ export function Navbar() {
       <div className="container mx-auto px-6 flex items-center justify-between">
         <Link href="/">
           <a className="flex items-center gap-2 group cursor-pointer shrink-0">
-            <div className="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center text-white shadow-lg shadow-blue-500/20">
-              <Shield className="w-6 h-6" />
-            </div>
-            <span className="font-heading font-black text-2xl tracking-tight text-white">
-              ACCOFY
-            </span>
+            <img 
+              src="/attached_assets/accofy-logo_1767049410883.png" 
+              alt="ACCOFY Logo" 
+              className="h-10 w-auto object-contain brightness-110 contrast-125"
+            />
           </a>
         </Link>
 

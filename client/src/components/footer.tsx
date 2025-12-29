@@ -9,12 +9,11 @@ export function Footer() {
           <div className="col-span-1 md:col-span-1">
             <Link href="/">
               <a className="flex items-center gap-2 mb-6 cursor-pointer">
-                <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center text-white">
-                  <BarChart3 className="w-5 h-5" />
-                </div>
-                <span className="font-heading font-bold text-xl text-white">
-                  Accofy
-                </span>
+                <img 
+                  src="/attached_assets/accofy-logo_1767049410883.png" 
+                  alt="ACCOFY Logo" 
+                  className="h-8 w-auto object-contain brightness-110 contrast-125"
+                />
               </a>
             </Link>
             <p className="text-sm text-slate-400 leading-relaxed mb-6">
