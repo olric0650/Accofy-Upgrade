@@ -28,12 +28,12 @@ export function Hero() {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 mb-8">
-              <Link href="/demo">
-                <Button size="lg" className="rounded-md px-8 h-14 text-lg font-bold bg-blue-600 hover:bg-blue-700 shadow-xl shadow-blue-200">
+              <Link href="/contact">
+                <Button size="lg" className="rounded-md px-8 h-14 text-lg font-bold bg-blue-600 hover:bg-blue-700 shadow-xl shadow-blue-200 cursor-pointer">
                   Request a Demo
                 </Button>
               </Link>
-              <Button variant="outline" size="lg" className="rounded-md px-8 h-14 text-lg font-bold border-2 border-slate-200 hover:bg-slate-100">
+              <Button variant="outline" size="lg" className="rounded-md px-8 h-14 text-lg font-bold border-2 border-slate-200 hover:bg-slate-100 cursor-pointer">
                 Explore Platform
               </Button>
             </div>

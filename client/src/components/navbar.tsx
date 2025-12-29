@@ -177,8 +177,8 @@ export function Navbar() {
               Login
             </a>
           </Link>
-          <Link href="/demo">
-             <Button className="rounded-md px-6 font-bold bg-blue-600 hover:bg-blue-700 shadow-lg shadow-blue-200 uppercase tracking-widest text-xs h-11">
+          <Link href="/contact">
+             <Button className="rounded-md px-6 font-bold bg-blue-600 hover:bg-blue-700 shadow-lg shadow-blue-200 uppercase tracking-widest text-xs h-11 cursor-pointer">
                Book a Demo
              </Button>
           </Link>
