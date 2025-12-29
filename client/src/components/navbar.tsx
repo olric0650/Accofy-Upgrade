@@ -45,14 +45,14 @@ export function Navbar() {
       <NavigationMenuLink asChild>
         <a 
           href={href}
-          className="flex gap-3 p-3 leading-none no-underline outline-none transition-colors hover:bg-slate-50 hover:text-blue-600 rounded-lg group"
+          className="flex gap-3 p-3 leading-none no-underline outline-none transition-colors hover:bg-white dark:hover:bg-slate-900 hover:shadow-sm border border-transparent hover:border-slate-100 dark:hover:border-slate-800 rounded-lg group"
         >
-          <div className="shrink-0 w-9 h-9 rounded-lg bg-blue-50 flex items-center justify-center text-blue-600 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+          <div className="shrink-0 w-9 h-9 rounded-lg bg-blue-50 dark:bg-blue-900/30 flex items-center justify-center text-blue-600 dark:text-blue-400 group-hover:bg-blue-600 group-hover:text-white transition-colors">
             <Icon className="w-5 h-5" />
           </div>
           <div>
-            <div className="text-sm font-bold mb-1">{title}</div>
-            <p className="text-xs leading-snug text-slate-500 line-clamp-2">
+            <div className="text-sm font-bold mb-1 text-slate-900 dark:text-slate-100 group-hover:text-blue-600 transition-colors">{title}</div>
+            <p className="text-xs leading-snug text-slate-500 dark:text-slate-400 line-clamp-2">
               {desc}
             </p>
           </div>
