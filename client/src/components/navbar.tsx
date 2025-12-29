@@ -1,7 +1,7 @@
 import { Link, useLocation } from "wouter";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
-import { Menu, X, Shield, ChevronDown, Zap, BarChart2, ShieldCheck, Users, FileText, Globe, LifeBuoy, BookOpen, MessageSquare } from "lucide-react";
+import { Menu, X, Shield, ChevronDown, Zap, BarChart2, ShieldCheck, Users, FileText, Globe, LifeBuoy, BookOpen, MessageSquare, Briefcase } from "lucide-react";
 import { useState, useEffect } from "react";
 import {
   NavigationMenu,
@@ -35,26 +35,6 @@ const customersItems = [
   { title: "Reviews", desc: "What our users say", icon: Users },
 ];
 
-function Briefcase(props: any) {
-  return (
-    <svg
-      {...props}
-      xmlns="http://www.w3.org/2000/svg"
-      width="24"
-      height="24"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-    >
-      <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
-      <rect width="20" height="14" x="2" y="6" rx="2" />
-    </svg>
-  );
-}
-
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -65,10 +45,13 @@ export function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const ListItem = ({ title, desc, icon: Icon }: any) => (
+  const ListItem = ({ title, desc, icon: Icon, href }: any) => (
     <li>
       <NavigationMenuLink asChild>
-        <a className="flex gap-3 p-3 leading-none no-underline outline-none transition-colors hover:bg-slate-50 hover:text-blue-600 rounded-lg group">
+        <a 
+          href={href}
+          className="flex gap-3 p-3 leading-none no-underline outline-none transition-colors hover:bg-slate-50 hover:text-blue-600 rounded-lg group"
+        >
           <div className="shrink-0 w-9 h-9 rounded-lg bg-blue-50 flex items-center justify-center text-blue-600 group-hover:bg-blue-600 group-hover:text-white transition-colors">
             <Icon className="w-5 h-5" />
           </div>
@@ -115,7 +98,7 @@ export function Navbar() {
                 <NavigationMenuContent>
                   <ul className="grid w-[400px] gap-3 p-4 md:w-[500px] md:grid-cols-2 lg:w-[600px]">
                     {platformItems.map((item) => (
-                      <ListItem key={item.title} {...item} />
+                      <ListItem key={item.title} {...item} href="#platform" />
                     ))}
                   </ul>
                 </NavigationMenuContent>
@@ -128,7 +111,7 @@ export function Navbar() {
                 <NavigationMenuContent>
                   <ul className="grid w-[400px] gap-3 p-4 md:w-[500px] md:grid-cols-2 lg:w-[600px]">
                     {solutionsItems.map((item) => (
-                      <ListItem key={item.title} {...item} />
+                      <ListItem key={item.title} {...item} href="#solutions" />
                     ))}
                   </ul>
                 </NavigationMenuContent>
@@ -141,7 +124,7 @@ export function Navbar() {
                 <NavigationMenuContent>
                   <ul className="grid w-[400px] gap-3 p-4 md:w-[500px] md:grid-cols-2 lg:w-[600px]">
                     {customersItems.map((item) => (
-                      <ListItem key={item.title} {...item} />
+                      <ListItem key={item.title} {...item} href="#customers" />
                     ))}
                   </ul>
                 </NavigationMenuContent>
@@ -154,7 +137,7 @@ export function Navbar() {
                 <NavigationMenuContent>
                   <ul className="grid w-[400px] gap-3 p-4 md:w-[500px] md:grid-cols-2 lg:w-[600px]">
                     {resourcesItems.map((item) => (
-                      <ListItem key={item.title} {...item} />
+                      <ListItem key={item.title} {...item} href="#resources" />
                     ))}
                   </ul>
                 </NavigationMenuContent>
@@ -196,7 +179,7 @@ export function Navbar() {
             <div className="space-y-4">
               <div className="font-black text-xs uppercase tracking-[0.2em] text-slate-400">Platform</div>
               {platformItems.map(item => (
-                <a key={item.title} href="#" className="flex items-center gap-3 py-2 text-sm font-bold text-slate-700">
+                <a key={item.title} href="#platform" onClick={() => setIsOpen(false)} className="flex items-center gap-3 py-2 text-sm font-bold text-slate-700">
                   <item.icon className="w-4 h-4 text-blue-600" /> {item.title}
                 </a>
               ))}
@@ -204,7 +187,7 @@ export function Navbar() {
             <div className="space-y-4">
               <div className="font-black text-xs uppercase tracking-[0.2em] text-slate-400">Solutions</div>
               {solutionsItems.map(item => (
-                <a key={item.title} href="#" className="flex items-center gap-3 py-2 text-sm font-bold text-slate-700">
+                <a key={item.title} href="#solutions" onClick={() => setIsOpen(false)} className="flex items-center gap-3 py-2 text-sm font-bold text-slate-700">
                   <item.icon className="w-4 h-4 text-blue-600" /> {item.title}
                 </a>
               ))}
@@ -213,7 +196,7 @@ export function Navbar() {
             <Link href="/contact" onClick={() => setIsOpen(false)}>
               <a className="text-sm font-bold text-slate-700 uppercase tracking-wider">Contact</a>
             </Link>
-            <Link href="/demo">
+            <Link href="/contact" onClick={() => setIsOpen(false)}>
               <Button className="w-full rounded-md font-bold bg-blue-600 uppercase tracking-widest text-xs h-12">Book a Demo</Button>
             </Link>
           </div>
