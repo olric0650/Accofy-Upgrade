@@ -127,7 +127,7 @@ export function Navbar() {
 
               <NavigationMenuItem>
                 <Link href="/about">
-                  <NavigationMenuLink className="group inline-flex h-10 w-max items-center justify-center rounded-md bg-transparent px-4 py-2 text-sm font-bold text-slate-300 uppercase tracking-wider transition-colors hover:text-white hover:bg-slate-800 focus:outline-none disabled:pointer-events-none disabled:opacity-50">
+                  <NavigationMenuLink className="group inline-flex h-10 w-max items-center justify-center rounded-md bg-transparent px-4 py-2 text-sm font-bold text-slate-300 uppercase tracking-wider transition-colors hover:text-white hover:bg-slate-800 focus:outline-none disabled:pointer-events-none disabled:opacity-50 cursor-pointer">
                     About
                   </NavigationMenuLink>
                 </Link>
@@ -135,7 +135,7 @@ export function Navbar() {
 
               <NavigationMenuItem>
                 <Link href="/contact">
-                  <NavigationMenuLink className="group inline-flex h-10 w-max items-center justify-center rounded-md bg-transparent px-4 py-2 text-sm font-bold text-slate-300 uppercase tracking-wider transition-colors hover:text-white hover:bg-slate-800 focus:outline-none disabled:pointer-events-none disabled:opacity-50">
+                  <NavigationMenuLink className="group inline-flex h-10 w-max items-center justify-center rounded-md bg-transparent px-4 py-2 text-sm font-bold text-slate-300 uppercase tracking-wider transition-colors hover:text-white hover:bg-slate-800 focus:outline-none disabled:pointer-events-none disabled:opacity-50 cursor-pointer">
                     Contact
                   </NavigationMenuLink>
                 </Link>
@@ -152,7 +152,7 @@ export function Navbar() {
           </Link>
         </div>
 
-        <button className="lg:hidden p-2 text-slate-900" onClick={() => setIsOpen(!isOpen)}>
+        <button className="lg:hidden p-2 text-white" onClick={() => setIsOpen(!isOpen)}>
           {isOpen ? <X /> : <Menu />}
         </button>
       </div>
