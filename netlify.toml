@@ -7,3 +7,6 @@
   to = "/index.html"
   status = 200
   force = true
+
+[context.production]
+  environment = { NODE_VERSION = "20" }
