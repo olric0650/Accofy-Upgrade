@@ -22,14 +22,14 @@ export default function Home() {
         <PlatformSection />
         <SolutionsSection />
         <HowItWorks />
-        <div id="about">
+        <section id="about">
           <About />
-        </div>
+        </section>
         <ResourcesSection />
         <InformationSection />
-        <div id="contact">
+        <section id="contact">
           <Contact />
-        </div>
+        </section>
       </main>
       <Footer />
     </div>
