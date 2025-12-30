@@ -126,19 +126,15 @@ export function Navbar() {
               </NavigationMenuItem>
 
               <NavigationMenuItem>
-                <Link href="/about">
-                  <NavigationMenuLink className="group inline-flex h-10 w-max items-center justify-center rounded-md bg-transparent px-4 py-2 text-sm font-bold text-slate-300 uppercase tracking-wider transition-colors hover:text-white hover:bg-slate-800 focus:outline-none disabled:pointer-events-none disabled:opacity-50 cursor-pointer">
-                    About
-                  </NavigationMenuLink>
-                </Link>
+                <a href="#about" className="group inline-flex h-10 w-max items-center justify-center rounded-md bg-transparent px-4 py-2 text-sm font-bold text-slate-300 uppercase tracking-wider transition-colors hover:text-white hover:bg-slate-800 focus:outline-none disabled:pointer-events-none disabled:opacity-50 cursor-pointer">
+                  About
+                </a>
               </NavigationMenuItem>
 
               <NavigationMenuItem>
-                <Link href="/contact">
-                  <NavigationMenuLink className="group inline-flex h-10 w-max items-center justify-center rounded-md bg-transparent px-4 py-2 text-sm font-bold text-slate-300 uppercase tracking-wider transition-colors hover:text-white hover:bg-slate-800 focus:outline-none disabled:pointer-events-none disabled:opacity-50 cursor-pointer">
-                    Contact
-                  </NavigationMenuLink>
-                </Link>
+                <a href="#contact" className="group inline-flex h-10 w-max items-center justify-center rounded-md bg-transparent px-4 py-2 text-sm font-bold text-slate-300 uppercase tracking-wider transition-colors hover:text-white hover:bg-slate-800 focus:outline-none disabled:pointer-events-none disabled:opacity-50 cursor-pointer">
+                  Contact
+                </a>
               </NavigationMenuItem>
             </NavigationMenuList>
           </NavigationMenu>
@@ -178,15 +174,11 @@ export function Navbar() {
               ))}
             </div>
             <div className="h-px bg-slate-100" />
-            <Link href="/about" onClick={() => setIsOpen(false)}>
-              <a className="text-sm font-bold text-slate-700 uppercase tracking-wider">About</a>
-            </Link>
-            <Link href="/contact" onClick={() => setIsOpen(false)}>
-              <a className="text-sm font-bold text-slate-700 uppercase tracking-wider">Contact</a>
-            </Link>
-            <Link href="/contact" onClick={() => setIsOpen(false)}>
+            <a href="#about" onClick={() => setIsOpen(false)} className="text-sm font-bold text-slate-700 uppercase tracking-wider">About</a>
+            <a href="#contact" onClick={() => setIsOpen(false)} className="text-sm font-bold text-slate-700 uppercase tracking-wider">Contact</a>
+            <a href="#contact" onClick={() => setIsOpen(false)}>
               <Button className="w-full rounded-md font-bold bg-blue-600 uppercase tracking-widest text-xs h-12">Book a Demo</Button>
-            </Link>
+            </a>
           </div>
         </div>
       )}

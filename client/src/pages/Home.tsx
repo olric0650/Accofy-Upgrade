@@ -4,11 +4,12 @@ import { AutomationSection } from "@/components/automation-section";
 import { Features } from "@/components/features";
 import { PlatformSection } from "@/components/platform-section";
 import { SolutionsSection } from "@/components/solutions-section";
-import { CustomersSection } from "@/components/customers-section";
-import { ResourcesSection } from "@/components/resources-section";
 import { HowItWorks } from "@/components/how-it-works";
+import { ResourcesSection } from "@/components/resources-section";
 import { InformationSection } from "@/components/information";
 import { Footer } from "@/components/footer";
+import About from "@/pages/About";
+import Contact from "@/pages/Contact";
 
 export default function Home() {
   return (
@@ -21,8 +22,14 @@ export default function Home() {
         <PlatformSection />
         <SolutionsSection />
         <HowItWorks />
+        <div id="about">
+          <About />
+        </div>
         <ResourcesSection />
         <InformationSection />
+        <div id="contact">
+          <Contact />
+        </div>
       </main>
       <Footer />
     </div>

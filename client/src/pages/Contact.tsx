@@ -41,7 +41,7 @@ export default function Contact() {
   }
 
   return (
-    <div className="pt-32 pb-20">
+    <div className="py-20 bg-white">
       <div className="container mx-auto px-6">
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-16">
