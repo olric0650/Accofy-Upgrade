@@ -73,11 +73,12 @@ export function Navbar() {
       <div className="container mx-auto px-6 flex items-center justify-between">
         <Link href="/">
           <a className="flex items-center gap-2 group cursor-pointer shrink-0">
-            <img 
-              src="/attached_assets/accofy-logo_1767049410883.png" 
-              alt="ACCOFY Logo" 
-              className="h-12 w-auto object-contain brightness-125 contrast-125"
-            />
+            <div className="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center text-white shadow-lg shadow-blue-500/20">
+              <Shield className="w-6 h-6" />
+            </div>
+            <span className="font-heading font-black text-2xl tracking-tight text-white uppercase">
+              ACCOFY
+            </span>
           </a>
         </Link>
 
@@ -144,11 +145,6 @@ export function Navbar() {
         </div>
 
         <div className="hidden lg:flex items-center gap-6 ml-auto">
-          <Link href="/login">
-            <a className="text-sm font-bold text-slate-300 hover:text-white transition-colors uppercase tracking-wider">
-              Login
-            </a>
-          </Link>
           <Link href="/contact">
              <Button className="rounded-md px-6 font-bold bg-blue-600 hover:bg-blue-700 shadow-lg shadow-blue-500/20 uppercase tracking-widest text-xs h-11 cursor-pointer">
                Book a Demo

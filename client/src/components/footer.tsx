@@ -8,12 +8,8 @@ export function Footer() {
         <div className="grid md:grid-cols-4 gap-12 mb-12">
           <div className="col-span-1 md:col-span-1">
             <Link href="/">
-              <a className="flex items-center gap-2 mb-6 cursor-pointer">
-                <img 
-                  src="/attached_assets/accofy-logo_1767049410883.png" 
-                  alt="ACCOFY Logo" 
-                  className="h-10 w-auto object-contain brightness-125 contrast-125"
-                />
+              <a className="flex items-center gap-2 mb-6 cursor-pointer text-white font-black text-2xl tracking-tighter">
+                ACCOFY
               </a>
             </Link>
             <p className="text-sm text-slate-400 leading-relaxed mb-6">
