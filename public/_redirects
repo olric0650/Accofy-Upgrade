@@ -1,0 +1,16 @@
+/* Netlify Redirects for SPAs */
+/* All routes should serve index.html to allow client-side routing */
+/* This file should be in the publish directory (e.g., client/dist or public) */
+
+/* If using Netlify's build process, you might need a _redirects file */
+/* in your public folder or configured in netlify.toml */
+
+/* General SPA Redirect */
+/* This ensures that when a user refreshes /about, Netlify serves index.html */
+/* and then wouter/react-router takes over */
+/* Note: In a standard Vite project, this usually goes into public/_redirects */
+
+/* 
+/_redirects:
+/*    /index.html   200
+*/
